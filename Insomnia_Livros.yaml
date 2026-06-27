@@ -1,0 +1,114 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Livros
+meta:
+  id: wrk_32a39ae8c5e74e78ac73e8ba87c34d6d
+  created: 1782172052766
+  modified: 1782175602240
+  description: ""
+collection:
+  - url: http://localhost:3000/livros
+    name: Criar livro
+    meta:
+      id: req_cb7da845c6ee4ed888bf7f9f6e0160b0
+      created: 1782172058883
+      modified: 1782175510982
+      isPrivate: false
+      description: ""
+      sortKey: -1782172058883
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "titulo": "Grande Sertao",
+          "autor": "Guimaroes Rosa"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3000/livros
+    name: Buscar Id
+    meta:
+      id: req_78858b5f223f4b3195e18353cc6a7d49
+      created: 1782172192381
+      modified: 1782172518103
+      isPrivate: false
+      description: ""
+      sortKey: -1782172192381
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3000/livros/2
+    name: Atualizar livros
+    meta:
+      id: req_09cb599ee17544a29f8f82b1e3855507
+      created: 1782172295783
+      modified: 1782175357642
+      isPrivate: false
+      description: ""
+      sortKey: -1782172295783
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "titulo": "vidas secas ",
+          "autor": "Graciano Ramos"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3000/livros/1
+    name: Delete livros
+    meta:
+      id: req_95f8ad1b0f754b2c93c41d54c47b65d5
+      created: 1782172381326
+      modified: 1782172435390
+      isPrivate: false
+      description: ""
+      sortKey: -1782172381326
+    method: DELETE
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_c510fe2c02267ad7c4e6a0932bd008dd2d92be69
+    created: 1782172052776
+    modified: 1782172052776
+environments:
+  name: Base Environment
+  meta:
+    id: env_c510fe2c02267ad7c4e6a0932bd008dd2d92be69
+    created: 1782172052775
+    modified: 1782172052775
+    isPrivate: false
